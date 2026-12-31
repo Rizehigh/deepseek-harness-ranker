@@ -1,508 +1,6 @@
 {
-  "updated_at": "2026-12-30T04:18:08.407Z",
+  "updated_at": "2026-12-31T04:28:57.523Z",
   "snapshots": {
-    "2026-11-01": {
-      "vinta/awesome-python": {
-        "stars": 331634,
-        "forks": 29045,
-        "issues": 24
-      },
-      "deepseek-ai/deepseek-harness": {
-        "stars": 267541,
-        "forks": 32454,
-        "issues": 0
-      },
-      "avelino/awesome-go": {
-        "stars": 191394,
-        "forks": 13687,
-        "issues": 98
-      },
-      "ollama/ollama": {
-        "stars": 185495,
-        "forks": 18809,
-        "issues": 4522
-      },
-      "msitarzewski/agency-agents": {
-        "stars": 165717,
-        "forks": 26828,
-        "issues": 213
-      },
-      "farion1231/cc-switch": {
-        "stars": 150670,
-        "forks": 9905,
-        "issues": 1112
-      },
-      "Graphify-Labs/graphify": {
-        "stars": 140074,
-        "forks": 13364,
-        "issues": 1627
-      },
-      "jaywcjlove/awesome-mac": {
-        "stars": 117488,
-        "forks": 9908,
-        "issues": 1805
-      },
-      "stablyai/orca": {
-        "stars": 111799,
-        "forks": 7065,
-        "issues": 7876
-      },
-      "thedotmack/claude-mem": {
-        "stars": 107988,
-        "forks": 9478,
-        "issues": 157
-      },
-      "nexu-io/open-design": {
-        "stars": 105216,
-        "forks": 11992,
-        "issues": 1328
-      },
-      "deepseek-ai/DeepSeek-V3": {
-        "stars": 104694,
-        "forks": 16741,
-        "issues": 310
-      },
-      "pbakaus/impeccable": {
-        "stars": 98404,
-        "forks": 5804,
-        "issues": 63
-      },
-      "punkpeye/awesome-mcp-servers": {
-        "stars": 97138,
-        "forks": 18910,
-        "issues": 3916
-      },
-      "tt-a1i/archify": {
-        "stars": 92172,
-        "forks": 6286,
-        "issues": 271
-      },
-      "bytedance/deer-flow": {
-        "stars": 84785,
-        "forks": 11903,
-        "issues": 999
-      },
-      "cheaper-inference/OmniRoute": {
-        "stars": 83270,
-        "forks": 12421,
-        "issues": 577
-      },
-      "shareAI-lab/learn-claude-code": {
-        "stars": 79640,
-        "forks": 12747,
-        "issues": 51
-      },
-      "unslothai/unsloth": {
-        "stars": 78885,
-        "forks": 7342,
-        "issues": 579
-      },
-      "rohitg00/ai-engineering-from-scratch": {
-        "stars": 76109,
-        "forks": 13439,
-        "issues": 89
-      },
-      "colbymchenry/codegraph": {
-        "stars": 76089,
-        "forks": 5046,
-        "issues": 212
-      },
-      "hiyouga/LlamaFactory": {
-        "stars": 75808,
-        "forks": 9325,
-        "issues": 1212
-      },
-      "hugohe3/ppt-master": {
-        "stars": 71701,
-        "forks": 5599,
-        "issues": 1
-      },
-      "NanmiCoder/MediaCrawler": {
-        "stars": 69357,
-        "forks": 13182,
-        "issues": 218
-      },
-      "openinterpreter/openinterpreter": {
-        "stars": 68765,
-        "forks": 5932,
-        "issues": 27
-      },
-      "shanraisshan/claude-code-best-practice": {
-        "stars": 68385,
-        "forks": 6800,
-        "issues": 36
-      },
-      "Alishahryar1/free-claude-code": {
-        "stars": 65481,
-        "forks": 10204,
-        "issues": 331
-      },
-      "jingyaogong/minimind": {
-        "stars": 64695,
-        "forks": 8462,
-        "issues": 59
-      },
-      "BerriAI/litellm": {
-        "stars": 62459,
-        "forks": 12882,
-        "issues": 5574
-      },
-      "1c7/chinese-independent-developer": {
-        "stars": 61971,
-        "forks": 5566,
-        "issues": 1
-      },
-      "rust-unofficial/awesome-rust": {
-        "stars": 60249,
-        "forks": 3755,
-        "issues": 9
-      },
-      "vectorize-io/hindsight": {
-        "stars": 57006,
-        "forks": 6859,
-        "issues": 169
-      },
-      "bojieli/ai-agent-book": {
-        "stars": 56774,
-        "forks": 6548,
-        "issues": 51
-      },
-      "Ebony-Vinyl/dsh-our-free-model": {
-        "stars": 54546,
-        "forks": 1496,
-        "issues": 100
-      },
-      "multica-ai/multica": {
-        "stars": 54463,
-        "forks": 7169,
-        "issues": 1875
-      },
-      "HKUDS/DeepTutor": {
-        "stars": 52942,
-        "forks": 6480,
-        "issues": 251
-      },
-      "KeygraphHQ/shannon": {
-        "stars": 50686,
-        "forks": 5854,
-        "issues": 30
-      },
-      "sickn33/agentic-awesome-skills": {
-        "stars": 48925,
-        "forks": 7100,
-        "issues": 3
-      },
-      "zhayujie/CowAgent": {
-        "stars": 47721,
-        "forks": 10416,
-        "issues": 40
-      },
-      "tashfeenahmed/freellmapi": {
-        "stars": 45239,
-        "forks": 6164,
-        "issues": 40
-      },
-      "tinyhumansai/openhuman": {
-        "stars": 42455,
-        "forks": 4203,
-        "issues": 367
-      },
-      "mindsdb/mindshub": {
-        "stars": 39835,
-        "forks": 6234,
-        "issues": 8
-      },
-      "can1357/oh-my-pi": {
-        "stars": 37352,
-        "forks": 4201,
-        "issues": 4374
-      },
-      "HKUDS/Vibe-Trading": {
-        "stars": 37310,
-        "forks": 6030,
-        "issues": 23
-      },
-      "Tencent/WeKnora": {
-        "stars": 36132,
-        "forks": 4913,
-        "issues": 752
-      },
-      "esengine/DeepSeek-Reasonix": {
-        "stars": 36023,
-        "forks": 2500,
-        "issues": 627
-      },
-      "anywhere-labs/dsh-desktop": {
-        "stars": 34293,
-        "forks": 1553,
-        "issues": 402
-      },
-      "BigPizzaV3/CodexPlusPlus": {
-        "stars": 32781,
-        "forks": 2113,
-        "issues": 63
-      },
-      "nanocoai/nanoclaw": {
-        "stars": 31064,
-        "forks": 12691,
-        "issues": 1034
-      },
-      "wilsonfreitas/awesome-quant": {
-        "stars": 30394,
-        "forks": 4271,
-        "issues": 226
-      },
-      "TencentCloud/TencentDB-Agent-Memory": {
-        "stars": 30314,
-        "forks": 2941,
-        "issues": 887
-      },
-      "rohitg00/agentmemory": {
-        "stars": 30052,
-        "forks": 2654,
-        "issues": 531
-      },
-      "srbhr/Resume-Matcher": {
-        "stars": 29010,
-        "forks": 5116,
-        "issues": 39
-      },
-      "OthmanAdi/planning-with-files": {
-        "stars": 27801,
-        "forks": 2308,
-        "issues": 7
-      },
-      "Hannibal046/Awesome-LLM": {
-        "stars": 27466,
-        "forks": 2764,
-        "issues": 491
-      },
-      "Molunerfinn/PicGo": {
-        "stars": 27445,
-        "forks": 2335,
-        "issues": 32
-      },
-      "yetone/magpie": {
-        "stars": 27032,
-        "forks": 2279,
-        "issues": 2605
-      },
-      "titanwings/distilly": {
-        "stars": 26250,
-        "forks": 2242,
-        "issues": 72
-      },
-      "enescingoz/awesome-n8n-templates": {
-        "stars": 26209,
-        "forks": 6587,
-        "issues": 80
-      },
-      "guillaumemeyer/watermarks-remover": {
-        "stars": 25789,
-        "forks": 2937,
-        "issues": 36
-      },
-      "liguodongiot/llm-action": {
-        "stars": 25237,
-        "forks": 2858,
-        "issues": 20
-      },
-      "browser-use/jev-ultrafast": {
-        "stars": 23996,
-        "forks": 1837,
-        "issues": 212
-      },
-      "jundot/omlx": {
-        "stars": 23238,
-        "forks": 2082,
-        "issues": 583
-      },
-      "spmallick/learnopencv": {
-        "stars": 23224,
-        "forks": 11645,
-        "issues": 221
-      },
-      "dream-num/univer": {
-        "stars": 22837,
-        "forks": 1916,
-        "issues": 146
-      },
-      "walkinglabs/learn-harness-engineering": {
-        "stars": 22685,
-        "forks": 2572,
-        "issues": 18
-      },
-      "awesome-dsh-plugin/awesome-dsh-plugin": {
-        "stars": 21800,
-        "forks": 6132,
-        "issues": 266
-      },
-      "liyupi/ai-guide": {
-        "stars": 21771,
-        "forks": 2371,
-        "issues": 2
-      },
-      "EthicalML/awesome-production-machine-learning": {
-        "stars": 21064,
-        "forks": 2616,
-        "issues": 43
-      },
-      "voyager-crew/voyager": {
-        "stars": 20514,
-        "forks": 686,
-        "issues": 5
-      },
-      "keon/awesome-nlp": {
-        "stars": 19119,
-        "forks": 2886,
-        "issues": 8
-      },
-      "andrewyng/openworker": {
-        "stars": 18782,
-        "forks": 2663,
-        "issues": 374
-      },
-      "wanshuiyin/Auto-claude-code-research-in-sleep": {
-        "stars": 18373,
-        "forks": 1506,
-        "issues": 75
-      },
-      "BradyFU/Awesome-Multimodal-Large-Language-Models": {
-        "stars": 18069,
-        "forks": 1135,
-        "issues": 118
-      },
-      "xerj-org/xerj": {
-        "stars": 17953,
-        "forks": 1398,
-        "issues": 83
-      },
-      "itwanger/toBeBetterJavaer": {
-        "stars": 17803,
-        "forks": 2429,
-        "issues": 72
-      },
-      "xx025/carrot": {
-        "stars": 17215,
-        "forks": 1449,
-        "issues": 55
-      },
-      "dataelement/dsh-desktop": {
-        "stars": 17009,
-        "forks": 587,
-        "issues": 138
-      },
-      "HKUDS/DeepCode": {
-        "stars": 16779,
-        "forks": 2189,
-        "issues": 29
-      },
-      "owainlewis/awesome-artificial-intelligence": {
-        "stars": 16752,
-        "forks": 2572,
-        "issues": 81
-      },
-      "GreyDGL/PentestGPT": {
-        "stars": 16221,
-        "forks": 2836,
-        "issues": 98
-      },
-      "HKUDS/OpenHarness": {
-        "stars": 16146,
-        "forks": 2608,
-        "issues": 98
-      },
-      "YishenTu/claudian": {
-        "stars": 15875,
-        "forks": 1083,
-        "issues": 68
-      },
-      "eigent-ai/eigent": {
-        "stars": 15703,
-        "forks": 1884,
-        "issues": 252
-      },
-      "k2-fsa/sherpa-onnx": {
-        "stars": 15651,
-        "forks": 1835,
-        "issues": 639
-      },
-      "nidhinjs/prompt-master": {
-        "stars": 15337,
-        "forks": 1776,
-        "issues": 30
-      },
-      "FlashML-org/FreeToken": {
-        "stars": 15014,
-        "forks": 1523,
-        "issues": 469
-      },
-      "akitaonrails/ai-memory": {
-        "stars": 14739,
-        "forks": 1060,
-        "issues": 13
-      },
-      "YuJunZhiXue/dsh-purge": {
-        "stars": 14661,
-        "forks": 3393,
-        "issues": 5
-      },
-      "krillinai/OpenCreator": {
-        "stars": 14058,
-        "forks": 1554,
-        "issues": 41
-      },
-      "EverMind-AI/EverOS": {
-        "stars": 13742,
-        "forks": 959,
-        "issues": 62
-      },
-      "Lightning-AI/litgpt": {
-        "stars": 13739,
-        "forks": 1538,
-        "issues": 326
-      },
-      "EvanLi/Github-Ranking": {
-        "stars": 12752,
-        "forks": 734,
-        "issues": 33
-      },
-      "ritchieng/the-incredible-pytorch": {
-        "stars": 12669,
-        "forks": 2212,
-        "issues": 6
-      },
-      "togg53192-cmd/jailbreaks": {
-        "stars": 12327,
-        "forks": 1854,
-        "issues": 23
-      },
-      "MemTensor/MemOS": {
-        "stars": 12212,
-        "forks": 1100,
-        "issues": 149
-      },
-      "moesnow/March7thAssistant": {
-        "stars": 12151,
-        "forks": 406,
-        "issues": 105
-      },
-      "kangarooking/cangjie-skill": {
-        "stars": 11951,
-        "forks": 1406,
-        "issues": 24
-      },
-      "EmbraceAGI/awesome-chatgpt-zh": {
-        "stars": 11794,
-        "forks": 1006,
-        "issues": 46
-      },
-      "getagentseal/codeburn": {
-        "stars": 11633,
-        "forks": 900,
-        "issues": 45
-      }
-    },
     "2026-11-02": {
       "vinta/awesome-python": {
         "stars": 331842,
@@ -30119,6 +29617,508 @@
         "stars": 19240,
         "forks": 686,
         "issues": 208
+      }
+    },
+    "2026-12-31": {
+      "vinta/awesome-python": {
+        "stars": 343710,
+        "forks": 29286,
+        "issues": 27
+      },
+      "deepseek-ai/deepseek-harness": {
+        "stars": 303070,
+        "forks": 38205,
+        "issues": 0
+      },
+      "stablyai/orca": {
+        "stars": 226540,
+        "forks": 14799,
+        "issues": 15284
+      },
+      "avelino/awesome-go": {
+        "stars": 203000,
+        "forks": 13922,
+        "issues": 92
+      },
+      "ollama/ollama": {
+        "stars": 191998,
+        "forks": 20030,
+        "issues": 5295
+      },
+      "msitarzewski/agency-agents": {
+        "stars": 179201,
+        "forks": 29272,
+        "issues": 302
+      },
+      "Graphify-Labs/graphify": {
+        "stars": 167242,
+        "forks": 16150,
+        "issues": 2117
+      },
+      "farion1231/cc-switch": {
+        "stars": 165359,
+        "forks": 10696,
+        "issues": 819
+      },
+      "pbakaus/impeccable": {
+        "stars": 134170,
+        "forks": 8208,
+        "issues": 82
+      },
+      "thedotmack/claude-mem": {
+        "stars": 124696,
+        "forks": 11071,
+        "issues": 139
+      },
+      "jaywcjlove/awesome-mac": {
+        "stars": 122134,
+        "forks": 12145,
+        "issues": 3949
+      },
+      "tt-a1i/archify": {
+        "stars": 115988,
+        "forks": 7972,
+        "issues": 422
+      },
+      "nexu-io/open-design": {
+        "stars": 114169,
+        "forks": 12739,
+        "issues": 1505
+      },
+      "deepseek-ai/DeepSeek-V3": {
+        "stars": 105094,
+        "forks": 16741,
+        "issues": 394
+      },
+      "punkpeye/awesome-mcp-servers": {
+        "stars": 99772,
+        "forks": 24462,
+        "issues": 9558
+      },
+      "cheaper-inference/OmniRoute": {
+        "stars": 98135,
+        "forks": 15771,
+        "issues": 472
+      },
+      "mvanhorn/last30days-skill": {
+        "stars": 89057,
+        "forks": 7930,
+        "issues": 20
+      },
+      "bytedance/deer-flow": {
+        "stars": 87897,
+        "forks": 12595,
+        "issues": 941
+      },
+      "ccch1mneyyy/dsh-Go": {
+        "stars": 86280,
+        "forks": 3565,
+        "issues": 2286
+      },
+      "unslothai/unsloth": {
+        "stars": 86068,
+        "forks": 8085,
+        "issues": 1148
+      },
+      "ruvnet/ruflo": {
+        "stars": 85763,
+        "forks": 10080,
+        "issues": 696
+      },
+      "rohitg00/ai-engineering-from-scratch": {
+        "stars": 84731,
+        "forks": 15330,
+        "issues": 102
+      },
+      "Alishahryar1/free-claude-code": {
+        "stars": 82995,
+        "forks": 12831,
+        "issues": 589
+      },
+      "shareAI-lab/learn-claude-code": {
+        "stars": 82203,
+        "forks": 13031,
+        "issues": 164
+      },
+      "colbymchenry/codegraph": {
+        "stars": 81524,
+        "forks": 5456,
+        "issues": 489
+      },
+      "eternity4719/HowToLiveBetter": {
+        "stars": 80506,
+        "forks": 7138,
+        "issues": 13
+      },
+      "tw93/Mole": {
+        "stars": 79521,
+        "forks": 2940,
+        "issues": 18
+      },
+      "jingyaogong/minimind": {
+        "stars": 78115,
+        "forks": 10046,
+        "issues": 92
+      },
+      "hindsightai/hindsight": {
+        "stars": 77297,
+        "forks": 9334,
+        "issues": 336
+      },
+      "shanraisshan/claude-code-best-practice": {
+        "stars": 77151,
+        "forks": 7408,
+        "issues": 91
+      },
+      "hiyouga/LlamaFactory": {
+        "stars": 76757,
+        "forks": 9517,
+        "issues": 1422
+      },
+      "NanmiCoder/MediaCrawler": {
+        "stars": 71653,
+        "forks": 13573,
+        "issues": 170
+      },
+      "tashfeenahmed/freellmapi": {
+        "stars": 70921,
+        "forks": 11053,
+        "issues": 86
+      },
+      "openinterpreter/openinterpreter": {
+        "stars": 69166,
+        "forks": 5960,
+        "issues": 55
+      },
+      "Gathin23/cleanyourtv": {
+        "stars": 67792,
+        "forks": 9083,
+        "issues": 161
+      },
+      "xtekky/gpt4free": {
+        "stars": 67281,
+        "forks": 13398,
+        "issues": 6
+      },
+      "BerriAI/litellm": {
+        "stars": 66447,
+        "forks": 14584,
+        "issues": 6516
+      },
+      "1c7/chinese-independent-developer": {
+        "stars": 63038,
+        "forks": 5822,
+        "issues": 3
+      },
+      "bojieli/ai-agent-book": {
+        "stars": 62603,
+        "forks": 7420,
+        "issues": 43
+      },
+      "multica-ai/multica": {
+        "stars": 62512,
+        "forks": 8209,
+        "issues": 2477
+      },
+      "Imbad0202/academic-research-skills": {
+        "stars": 62237,
+        "forks": 4717,
+        "issues": 52
+      },
+      "rust-unofficial/awesome-rust": {
+        "stars": 62079,
+        "forks": 4058,
+        "issues": 8
+      },
+      "sickn33/agentic-awesome-skills": {
+        "stars": 56061,
+        "forks": 8046,
+        "issues": 40
+      },
+      "KeygraphHQ/shannon": {
+        "stars": 55688,
+        "forks": 6579,
+        "issues": 30
+      },
+      "yetone/magpie": {
+        "stars": 53783,
+        "forks": 5163,
+        "issues": 7981
+      },
+      "serhii-londar/open-source-mac-os-apps": {
+        "stars": 52721,
+        "forks": 4079,
+        "issues": 384
+      },
+      "THU-MAIC/OpenMAIC": {
+        "stars": 49788,
+        "forks": 7635,
+        "issues": 68
+      },
+      "AstrBotDevs/AstrBot": {
+        "stars": 49024,
+        "forks": 3931,
+        "issues": 1417
+      },
+      "zhayujie/CowAgent": {
+        "stars": 48621,
+        "forks": 10540,
+        "issues": 97
+      },
+      "volcengine/OpenViking": {
+        "stars": 44318,
+        "forks": 3821,
+        "issues": 2144
+      },
+      "tinyhumansai/openhuman": {
+        "stars": 43395,
+        "forks": 4249,
+        "issues": 329
+      },
+      "can1357/oh-my-pi": {
+        "stars": 42274,
+        "forks": 5122,
+        "issues": 2712
+      },
+      "alchaincyf/nuwa-skill": {
+        "stars": 41667,
+        "forks": 5173,
+        "issues": 2
+      },
+      "hpcaitech/ColossalAI": {
+        "stars": 41426,
+        "forks": 4493,
+        "issues": 406
+      },
+      "datalab-to/marker": {
+        "stars": 41380,
+        "forks": 3018,
+        "issues": 120
+      },
+      "codewhale-hq/Codewhale": {
+        "stars": 41309,
+        "forks": 3628,
+        "issues": 170
+      },
+      "Tencent/WeKnora": {
+        "stars": 40316,
+        "forks": 5822,
+        "issues": 1650
+      },
+      "mindsdb/mindshub": {
+        "stars": 39922,
+        "forks": 6224,
+        "issues": 10
+      },
+      "anywhere-labs/dsh-desktop": {
+        "stars": 38406,
+        "forks": 1720,
+        "issues": 448
+      },
+      "esengine/DeepSeek-Reasonix": {
+        "stars": 35809,
+        "forks": 2647,
+        "issues": 738
+      },
+      "BigPizzaV3/CodexPlusPlus": {
+        "stars": 34032,
+        "forks": 2248,
+        "issues": 28
+      },
+      "milind-soni/OpenMausBot": {
+        "stars": 33712,
+        "forks": 4902,
+        "issues": 503
+      },
+      "togg53192-cmd/jailbreaks": {
+        "stars": 33181,
+        "forks": 6842,
+        "issues": 87
+      },
+      "alchaincyf/huashu-design": {
+        "stars": 33072,
+        "forks": 3403,
+        "issues": 1
+      },
+      "dream-num/univer": {
+        "stars": 32810,
+        "forks": 2849,
+        "issues": 205
+      },
+      "BitterSecurity/Decepticon": {
+        "stars": 32323,
+        "forks": 5687,
+        "issues": 103
+      },
+      "wilsonfreitas/awesome-quant": {
+        "stars": 31965,
+        "forks": 4770,
+        "issues": 623
+      },
+      "TencentCloud/TencentDB-Agent-Memory": {
+        "stars": 31759,
+        "forks": 3147,
+        "issues": 721
+      },
+      "guillaumemeyer/watermarks-remover": {
+        "stars": 31530,
+        "forks": 3477,
+        "issues": 25
+      },
+      "yikart/AiToEarn": {
+        "stars": 31445,
+        "forks": 5437,
+        "issues": 11
+      },
+      "nanocoai/nanoclaw": {
+        "stars": 31377,
+        "forks": 12520,
+        "issues": 1086
+      },
+      "rohitg00/agentmemory": {
+        "stars": 31206,
+        "forks": 2808,
+        "issues": 281
+      },
+      "HandsOnLLM/Hands-On-Large-Language-Models": {
+        "stars": 30818,
+        "forks": 6962,
+        "issues": 53
+      },
+      "zhiwehu/Python-programming-exercises": {
+        "stars": 30077,
+        "forks": 6982,
+        "issues": 19
+      },
+      "srbhr/Resume-Matcher": {
+        "stars": 29790,
+        "forks": 5192,
+        "issues": 52
+      },
+      "OthmanAdi/planning-with-files": {
+        "stars": 28892,
+        "forks": 2387,
+        "issues": 12
+      },
+      "xerj-org/xerj": {
+        "stars": 28084,
+        "forks": 1357,
+        "issues": 121
+      },
+      "walkinglabs/learn-harness-engineering": {
+        "stars": 27697,
+        "forks": 3193,
+        "issues": 27
+      },
+      "Molunerfinn/PicGo": {
+        "stars": 27613,
+        "forks": 2333,
+        "issues": 33
+      },
+      "Hannibal046/Awesome-LLM": {
+        "stars": 27577,
+        "forks": 2847,
+        "issues": 506
+      },
+      "titanwings/distilly": {
+        "stars": 27548,
+        "forks": 2335,
+        "issues": 73
+      },
+      "awesome-dsh-plugin/awesome-dsh-plugin": {
+        "stars": 27327,
+        "forks": 13190,
+        "issues": 1218
+      },
+      "enescingoz/awesome-n8n-templates": {
+        "stars": 27044,
+        "forks": 6846,
+        "issues": 6
+      },
+      "jundot/omlx": {
+        "stars": 26605,
+        "forks": 2585,
+        "issues": 669
+      },
+      "deepseek-ai/dsh-superagent-prototype": {
+        "stars": 25889,
+        "forks": 3308,
+        "issues": 0
+      },
+      "liguodongiot/llm-action": {
+        "stars": 25357,
+        "forks": 2853,
+        "issues": 19
+      },
+      "browser-use/jev-ultrafast": {
+        "stars": 25164,
+        "forks": 1925,
+        "issues": 214
+      },
+      "KKKKhazix/khazix-skills": {
+        "stars": 24988,
+        "forks": 2565,
+        "issues": 33
+      },
+      "img2threejs/img2threejs": {
+        "stars": 24309,
+        "forks": 2082,
+        "issues": 137
+      },
+      "kingcharleslzy-ai/dsh-purge": {
+        "stars": 23469,
+        "forks": 6593,
+        "issues": 56
+      },
+      "liyupi/ai-guide": {
+        "stars": 23312,
+        "forks": 2530,
+        "issues": 22
+      },
+      "spmallick/learnopencv": {
+        "stars": 23297,
+        "forks": 11600,
+        "issues": 220
+      },
+      "nexu-io/openmotion": {
+        "stars": 21810,
+        "forks": 2201,
+        "issues": 179
+      },
+      "wanshuiyin/Auto-claude-code-research-in-sleep": {
+        "stars": 21550,
+        "forks": 1702,
+        "issues": 90
+      },
+      "ersinkoc/phonebox": {
+        "stars": 21304,
+        "forks": 2004,
+        "issues": 32
+      },
+      "EthicalML/awesome-production-machine-learning": {
+        "stars": 21201,
+        "forks": 2634,
+        "issues": 46
+      },
+      "voyager-crew/voyager": {
+        "stars": 21129,
+        "forks": 715,
+        "issues": 8
+      },
+      "ccusage/ccusage": {
+        "stars": 20111,
+        "forks": 1002,
+        "issues": 12
+      },
+      "amosblomqvist/learnharness": {
+        "stars": 19923,
+        "forks": 2324,
+        "issues": 1106
+      },
+      "dataelement/dsh-desktop": {
+        "stars": 19300,
+        "forks": 687,
+        "issues": 207
       }
     }
   }
